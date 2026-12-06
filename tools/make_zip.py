@@ -10,8 +10,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 EXCLUDED_DIRS = {".venv", "__pycache__", ".git", ".claude", "logs", "backups", ".ruff_cache", ".pytest_cache",
                  "dist", "build", "downloads", "edgeprof",
-                 "outbox", "exports", "reports"}
-EXCLUDED_NAMES = {".env", ".coverage"}
+                 "outbox", "exports", "reports", "video"}
+EXCLUDED_NAMES = {".env", ".coverage", "ОПУБЛИКОВАТЬ_НА_GITHUB.bat"}
 EXCLUDED_SUFFIXES = {".db-wal", ".db-shm", ".zip", ".pyc"}
 DB_FILE = ROOT / "data" / "zhetkizpro.db"
 PROJECT = "ЖеткізПро"
