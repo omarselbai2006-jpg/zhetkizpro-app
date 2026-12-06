@@ -9,10 +9,6 @@ logs/
 .pytest_cache/
 .claude/
 *.zip
-*.exe
-packaging/build/
-packaging/dist/
-website/downloads/
 # Рабочие файлы и письма (могут содержать личные адреса)
 data/outbox/
 data/exports/

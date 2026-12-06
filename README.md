@@ -86,25 +86,6 @@ python tools/take_account_screenshots.py
 python tools/make_zip.py АтыЖөні Топ
 ```
 
-## Windows орнатқышы және сайт / Установщик и сайт
-
-Дайын орнатқыш: `website\downloads\ZhetkizPro-Setup-1.0.exe`. Сайт: `website\index.html`.
-Собранная программа хранит базу, модели и журнал в `%LOCALAPPDATA%\ZhetkizPro`.
-
-Қайта жинау / Пересборка (нужны PyInstaller и Inno Setup 6):
-
-```bash
-.venv\Scripts\pyinstaller.exe packaging\zhetkizpro.spec --noconfirm --distpath packaging\dist --workpath packaging\build
-```
-
-```bash
-"%LOCALAPPDATA%\Programs\Inno Setup 6\ISCC.exe" packaging\installer.iss
-```
-
-```bash
-.venv\Scripts\python.exe tools\build_site.py
-```
-
 ## Құжаттама / Документация
 
 | Файл | Мазмұны |
