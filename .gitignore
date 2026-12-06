@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+.env
+logs/
+*.db-wal
+*.db-shm
+.coverage
+.ruff_cache/
+.pytest_cache/
+.claude/
+*.zip
+*.exe
+packaging/build/
+packaging/dist/
+website/downloads/
+# Рабочие файлы и письма (могут содержать личные адреса)
+data/outbox/
+data/exports/
+data/backups/
+# Отчёты и видео сдаются отдельно
+docs/reports/
+docs/video/
+docs/criteria.docx

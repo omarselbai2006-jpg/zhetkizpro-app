@@ -1,0 +1,23 @@
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B"]
+ignore = ["N802"]
+
+[tool.ruff.lint.pycodestyle]
+# Длинные строки — это тексты интерфейса на казахском, их не переносим
+max-line-length = 160
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+qt_api = "pyside6"
+addopts = "-p no:cacheprovider"
+
+[tool.coverage.run]
+source = ["app"]
